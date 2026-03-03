@@ -1,0 +1,29 @@
+# Nutanix Cloud Infrastructure Workshop
+
+In this hands-on lab, you will learn how to:
+* Welcome to the Nutanix Cloud Infrastructure Workshop! This workshop will introduces Nutanix Core technologies and many everyday management tasks.
+* You will explore Prism Central (PC) and become familiar with its features and navigation. You will use PC to perform basic cluster administration tasks, including storage and networking. You will also walk through basic VM deployment and management tasks with Prism and AHV. 
+* At the end of this workshop, attendees should understand the core concepts and technologies that comprise the Nutanix Cloud Platform.
+* This workshop is included hand-on for workload migration from an environment to Nutanix. Nutanix Move simplifies the migration process into just a few steps. When the time comes to perform the migration to Nutanix from one of the supported pathways.
+
+
+## Agenda
+* [Technology Overview](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+* [Storage Configuration](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
+* [Deploying and Managing Workloads](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
+* [Category and Policy Management](https://github.com/anapat44/NCM-Workshop/wiki/4.-NCM-Demo-(Optional))
+* [Identity and Access Management (IAM)](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+* [Data Protection & Approval Policy](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
+* [Migrate VM with Move (Optional)](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
+
+***
+
+## HOSTED POC LAB - ACCESS INSTRUCTIONS
+Access to the Nutanix Hosted POC Lab environment is available via virtual desktops (Parallels/Frame) or via VPN.
+### Lab Access Methods
+For more information about accessing the environment via VDI, VPN or sharing data with Nutanix, see the following content:
+https://anapat44.github.io/nutanix-workshop/
+
+***
+[Next](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+

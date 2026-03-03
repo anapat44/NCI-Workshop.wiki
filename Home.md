@@ -9,12 +9,12 @@ In this hands-on lab, you will learn how to:
 
 ## Agenda
 * [Technology Overview](https://github.com/anapat44/NCI-Workshop/wiki/1.-Technology-Overview)
-* [Storage Configuration](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
-* [Deploying and Managing Workloads](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
-* [Category and Policy Management](https://github.com/anapat44/NCM-Workshop/wiki/4.-NCM-Demo-(Optional))
-* [Identity and Access Management (IAM)](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
-* [Data Protection & Approval Policy](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
-* [Migrate VM with Move (Optional)](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
+* [Storage Configuration](https://github.com/anapat44/NCI-Workshop/wiki/2.-Storage-Configuration)
+* [Deploying and Managing Workloads](https://github.com/anapat44/NCI-Workshop/wiki/3.-Deploying-and-Managing-Workloads)
+* [Category and Policy Management](https://github.com/anapat44/NCI-Workshop/wiki/4.-Category-and-Policy-Management)
+* [Identity and Access Management (IAM)](https://github.com/anapat44/NCI-Workshop/wiki/5.-Identity-and-Access-Management-(IAM))
+* [Data Protection & Approval Policy](https://github.com/anapat44/NCI-Workshop/wiki/6.-Data-Protection-&-Approval-Policy)
+* [Migrate VM with Move (Optional)](https://github.com/anapat44/NCI-Workshop/wiki/7.-Migrate-VM-with-Move-(Optional))
 
 ***
 

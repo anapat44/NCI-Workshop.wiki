@@ -25,5 +25,5 @@ For more information about accessing the environment via VDI, VPN or sharing dat
 https://anapat44.github.io/nutanix-workshop/
 
 ***
-[Next](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+[Next](https://github.com/anapat44/NCI-Workshop/wiki/1.-Technology-Overview)
 

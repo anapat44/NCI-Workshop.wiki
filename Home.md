@@ -8,7 +8,7 @@ In this hands-on lab, you will learn how to:
 
 
 ## Agenda
-* [Technology Overview](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+* [Technology Overview](https://github.com/anapat44/NCI-Workshop/wiki/1.-Technology-Overview)
 * [Storage Configuration](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
 * [Deploying and Managing Workloads](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
 * [Category and Policy Management](https://github.com/anapat44/NCM-Workshop/wiki/4.-NCM-Demo-(Optional))
